@@ -1,0 +1,84 @@
+/* style.css */
+@charset "utf-8"; /* */
+
+/* Reseteo básico de márgenes basándonos en los apuntes */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* */
+    margin: 0;
+    padding: 0;
+    background-color: #f1e2b9;
+}
+
+/* --- Cabecera con imagen de fondo --- */
+header {
+    background-image: url('images/fondo_cabecera.jpg'); /* Recuerda poner una imagen en una carpeta images[cite: 4] */
+    background-size: cover; /*[cite: 4] */
+    background-position: center; /*[cite: 4] */
+    color: #1C2529;
+    text-align: center;
+    padding: 3em; /*[cite: 2] */
+}
+
+header h1 {
+    font-size: 2.5em; /*[cite: 1] */
+    margin-bottom: 0.2em; /*[cite: 5] */
+}
+
+/* --- Menú de Navegación FLEX ---[cite: 5] */
+nav ul {
+    list-style-type: none; /*[cite: 5] */
+    margin: 0;
+    padding: 0;
+    display: flex; /*[cite: 5] */
+    flex-direction: row; /*[cite: 5] */
+    background-color: #D4A373;
+}
+
+nav li {
+    flex-grow: 1; /*[cite: 5] */
+}
+
+nav a {
+    display: block; /*[cite: 5] */
+    padding: 1em; /*[cite: 5] */
+    color: white; /*[cite: 5] */
+    text-align: center; /*[cite: 5] */
+    text-decoration: none; /*[cite: 5] */
+}
+
+nav a:hover {
+    background-color: #77593b; /* Efecto hover[cite: 5] */
+}
+
+/* --- Contenido Principal --- */
+.content {
+    padding: 20px; /*[cite: 4] */
+    box-sizing: border-box; /*[cite: 4] */
+    background-color: white;
+    margin: 20px; /*[cite: 4] */
+    border-radius: 10px; /* Bordes redondeados[cite: 4] */
+    box-shadow: 0 0 5px #888; /* Sombra sutil[cite: 4] */
+}
+
+/* --- Secciones y Artículos --- */
+section h2 {
+    color: #333;
+}
+
+article {
+    margin-bottom: 1em; /*[cite: 2] */
+}
+
+/* --- Pie de Página --- */
+footer {
+    background-color: #D4A373;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    margin-top: 20px; /*[cite: 4] */
+}
+
+footer a {
+    color: #2c0eec;
+    text-decoration: none;
+}
