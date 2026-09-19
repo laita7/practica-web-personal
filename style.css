@@ -1,81 +1,74 @@
-/* style.css */
-@charset "utf-8"; /* */
+@charset "utf-8";
 
-/* Reseteo básico de márgenes basándonos en los apuntes */
 body {
-    font-family: Arial, Helvetica, sans-serif; /* */
+    font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 0;
     background-color: #f1e2b9;
 }
 
-/* --- Cabecera con imagen de fondo --- */
 header {
-    background-image: url('images/fondo_cabecera.jpg'); /* Recuerda poner una imagen en una carpeta images[cite: 4] */
-    background-size: cover; /*[cite: 4] */
-    background-position: center; /*[cite: 4] */
+    background-image: url('images/fondo_cabecera.jpg');
+    background-size: cover;
+    background-position: center;
     color: #1C2529;
     text-align: center;
-    padding: 3em; /*[cite: 2] */
+    padding: 3em;
 }
 
 header h1 {
-    font-size: 2.5em; /*[cite: 1] */
-    margin-bottom: 0.2em; /*[cite: 5] */
+    font-size: 2.5em;
+    margin-bottom: 0.2em;
 }
 
-/* --- Menú de Navegación FLEX ---[cite: 5] */
 nav ul {
-    list-style-type: none; /*[cite: 5] */
+    list-style-type: none;
     margin: 0;
     padding: 0;
-    display: flex; /*[cite: 5] */
-    flex-direction: row; /*[cite: 5] */
+    display: flex;
+    flex-direction: row;
     background-color: #D4A373;
 }
 
 nav li {
-    flex-grow: 1; /*[cite: 5] */
+    flex-grow: 1;
 }
 
 nav a {
-    display: block; /*[cite: 5] */
-    padding: 1em; /*[cite: 5] */
-    color: white; /*[cite: 5] */
-    text-align: center; /*[cite: 5] */
-    text-decoration: none; /*[cite: 5] */
+    display: block;
+    padding: 1em;
+    color: white;
+    text-align: center;
+    text-decoration: none;
 }
 
 nav a:hover {
-    background-color: #77593b; /* Efecto hover[cite: 5] */
+    background-color: #77593b;
 }
 
-/* --- Contenido Principal --- */
 .content {
-    padding: 20px; /*[cite: 4] */
-    box-sizing: border-box; /*[cite: 4] */
+    padding: 20px;
+    box-sizing: border-box;
     background-color: white;
-    margin: 20px; /*[cite: 4] */
-    border-radius: 10px; /* Bordes redondeados[cite: 4] */
-    box-shadow: 0 0 5px #888; /* Sombra sutil[cite: 4] */
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #888;
 }
 
-/* --- Secciones y Artículos --- */
 section h2 {
     color: #333;
 }
 
 article {
-    margin-bottom: 1em; /*[cite: 2] */
+    margin-bottom: 1em;
 }
 
-/* --- Pie de Página --- */
 footer {
     background-color: #D4A373;
     color: white;
     text-align: center;
     padding: 1em;
-    margin-top: 20px; /*[cite: 4] */
+    margin-top: 20px;
 }
 
 footer a {
