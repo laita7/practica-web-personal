@@ -4,7 +4,7 @@ Página web personal desarrollada como primera práctica de la asignatura **Tecn
 
 ## Páginas
 
-- **Inicio** (`portada.html`): presentación general del sitio.
+- **Inicio** (`index.html`): presentación general del sitio.
 - **Acerca de mí** (`acerca de mi.html`): perfil personal, estudios y habilidades técnicas.
 - **Portfolio** (`portfolio.html`): trabajos y proyectos realizados en la asignatura.
 - **Contacto** (`contacto.html`): datos de contacto (email, teléfono, ubicación).
@@ -13,7 +13,7 @@ Todas las páginas comparten una barra de navegación común y una hoja de estil
 
 ## Cómo verla
 
-Para acceder a la página web la url es https://github.com/laita7/practica-web-personal.git
+La página está publicada con GitHub Pages en https://laita7.github.io/practica-web-personal/
 
 ## Autor
 
