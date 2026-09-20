@@ -13,7 +13,7 @@ Todas las páginas comparten una barra de navegación común y una hoja de estil
 
 ## Cómo verla
 
-La página está publicada con GitHub Pages en https://laita7.github.io/practica-web-personal/
+La página está publicada con GitHub Pages en https://github.com/laita7/practica-web-personal.git
 
 ## Autor
 
